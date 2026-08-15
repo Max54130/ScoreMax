@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ScoreMax" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:statusBarColor">#0a1816</item>
+        <item name="android:navigationBarColor">#0a1816</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#0a1816</item>
+    </style>
+
+    <!-- Theme pour le Splash Screen natif (Android 12+) -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#0a1816</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.ScoreMax</item>
+    </style>
+</resources>
